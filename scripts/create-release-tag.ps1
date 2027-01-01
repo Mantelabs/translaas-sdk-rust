@@ -31,7 +31,7 @@ if ([string]::IsNullOrEmpty($Version)) {
 }
 
 if ([string]::IsNullOrEmpty($Version)) {
-    Write-Error 'Could not determine version. Pass as argument (e.g. 0.4.1).'
+    Write-Error 'Could not determine version. Pass as argument (e.g. 0.5.0).'
     exit 1
 }
 
